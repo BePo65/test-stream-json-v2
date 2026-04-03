@@ -1,0 +1,412 @@
+[
+  {
+    "name": "startArray"
+  },
+  {
+    "name": "startObject"
+  },
+  {
+    "name": "startKey"
+  },
+  {
+    "name": "stringChunk",
+    "value": "name"
+  },
+  {
+    "name": "endKey"
+  },
+  {
+    "name": "keyValue",
+    "value": "name"
+  },
+  {
+    "name": "startString"
+  },
+  {
+    "name": "stringChunk",
+    "value": "@kessler/tableify"
+  },
+  {
+    "name": "endString"
+  },
+  {
+    "name": "stringValue",
+    "value": "@kessler/tableify"
+  },
+  {
+    "name": "startKey"
+  },
+  {
+    "name": "stringChunk",
+    "value": "licenseType"
+  },
+  {
+    "name": "endKey"
+  },
+  {
+    "name": "keyValue",
+    "value": "licenseType"
+  },
+  {
+    "name": "startString"
+  },
+  {
+    "name": "stringChunk",
+    "value": "MIT"
+  },
+  {
+    "name": "endString"
+  },
+  {
+    "name": "stringValue",
+    "value": "MIT"
+  },
+  {
+    "name": "startKey"
+  },
+  {
+    "name": "stringChunk",
+    "value": "link"
+  },
+  {
+    "name": "endKey"
+  },
+  {
+    "name": "keyValue",
+    "value": "link"
+  },
+  {
+    "name": "startString"
+  },
+  {
+    "name": "stringChunk",
+    "value": "git+https://github.com/kessler/node-tableify.git"
+  },
+  {
+    "name": "endString"
+  },
+  {
+    "name": "stringValue",
+    "value": "git+https://github.com/kessler/node-tableify.git"
+  },
+  {
+    "name": "startKey"
+  },
+  {
+    "name": "stringChunk",
+    "value": "remoteVersion"
+  },
+  {
+    "name": "endKey"
+  },
+  {
+    "name": "keyValue",
+    "value": "remoteVersion"
+  },
+  {
+    "name": "startString"
+  },
+  {
+    "name": "stringChunk",
+    "value": "1.0.2"
+  },
+  {
+    "name": "endString"
+  },
+  {
+    "name": "stringValue",
+    "value": "1.0.2"
+  },
+  {
+    "name": "startKey"
+  },
+  {
+    "name": "stringChunk",
+    "value": "installedVersion"
+  },
+  {
+    "name": "endKey"
+  },
+  {
+    "name": "keyValue",
+    "value": "installedVersion"
+  },
+  {
+    "name": "startString"
+  },
+  {
+    "name": "stringChunk",
+    "value": "1.0.2"
+  },
+  {
+    "name": "endString"
+  },
+  {
+    "name": "stringValue",
+    "value": "1.0.2"
+  },
+  {
+    "name": "startKey"
+  },
+  {
+    "name": "stringChunk",
+    "value": "definedVersion"
+  },
+  {
+    "name": "endKey"
+  },
+  {
+    "name": "keyValue",
+    "value": "definedVersion"
+  },
+  {
+    "name": "startString"
+  },
+  {
+    "name": "stringChunk",
+    "value": "^1.0.2"
+  },
+  {
+    "name": "endString"
+  },
+  {
+    "name": "stringValue",
+    "value": "^1.0.2"
+  },
+  {
+    "name": "startKey"
+  },
+  {
+    "name": "stringChunk",
+    "value": "author"
+  },
+  {
+    "name": "endKey"
+  },
+  {
+    "name": "keyValue",
+    "value": "author"
+  },
+  {
+    "name": "startString"
+  },
+  {
+    "name": "stringChunk",
+    "value": "Dan VerWeire, Yaniv Kessler"
+  },
+  {
+    "name": "endString"
+  },
+  {
+    "name": "stringValue",
+    "value": "Dan VerWeire, Yaniv Kessler"
+  },
+  {
+    "name": "endObject"
+  },
+  {
+    "name": "startObject"
+  },
+  {
+    "name": "startKey"
+  },
+  {
+    "name": "stringChunk",
+    "value": "name"
+  },
+  {
+    "name": "endKey"
+  },
+  {
+    "name": "keyValue",
+    "value": "name"
+  },
+  {
+    "name": "startString"
+  },
+  {
+    "name": "stringChunk",
+    "value": "debug"
+  },
+  {
+    "name": "endString"
+  },
+  {
+    "name": "stringValue",
+    "value": "debug"
+  },
+  {
+    "name": "startKey"
+  },
+  {
+    "name": "stringChunk",
+    "value": "licenseType"
+  },
+  {
+    "name": "endKey"
+  },
+  {
+    "name": "keyValue",
+    "value": "licenseType"
+  },
+  {
+    "name": "startString"
+  },
+  {
+    "name": "stringChunk",
+    "value": "MIT"
+  },
+  {
+    "name": "endString"
+  },
+  {
+    "name": "stringValue",
+    "value": "MIT"
+  },
+  {
+    "name": "startKey"
+  },
+  {
+    "name": "stringChunk",
+    "value": "link"
+  },
+  {
+    "name": "endKey"
+  },
+  {
+    "name": "keyValue",
+    "value": "link"
+  },
+  {
+    "name": "startString"
+  },
+  {
+    "name": "stringChunk",
+    "value": "git://github.com/debug-js/debug.git"
+  },
+  {
+    "name": "endString"
+  },
+  {
+    "name": "stringValue",
+    "value": "git://github.com/debug-js/debug.git"
+  },
+  {
+    "name": "startKey"
+  },
+  {
+    "name": "stringChunk",
+    "value": "remoteVersion"
+  },
+  {
+    "name": "endKey"
+  },
+  {
+    "name": "keyValue",
+    "value": "remoteVersion"
+  },
+  {
+    "name": "startString"
+  },
+  {
+    "name": "stringChunk",
+    "value": "4.3.7"
+  },
+  {
+    "name": "endString"
+  },
+  {
+    "name": "stringValue",
+    "value": "4.3.7"
+  },
+  {
+    "name": "startKey"
+  },
+  {
+    "name": "stringChunk",
+    "value": "installedVersion"
+  },
+  {
+    "name": "endKey"
+  },
+  {
+    "name": "keyValue",
+    "value": "installedVersion"
+  },
+  {
+    "name": "startString"
+  },
+  {
+    "name": "stringChunk",
+    "value": "4.3.7"
+  },
+  {
+    "name": "endString"
+  },
+  {
+    "name": "stringValue",
+    "value": "4.3.7"
+  },
+  {
+    "name": "startKey"
+  },
+  {
+    "name": "stringChunk",
+    "value": "definedVersion"
+  },
+  {
+    "name": "endKey"
+  },
+  {
+    "name": "keyValue",
+    "value": "definedVersion"
+  },
+  {
+    "name": "startString"
+  },
+  {
+    "name": "stringChunk",
+    "value": "^4.3.7"
+  },
+  {
+    "name": "endString"
+  },
+  {
+    "name": "stringValue",
+    "value": "^4.3.7"
+  },
+  {
+    "name": "startKey"
+  },
+  {
+    "name": "stringChunk",
+    "value": "author"
+  },
+  {
+    "name": "endKey"
+  },
+  {
+    "name": "keyValue",
+    "value": "author"
+  },
+  {
+    "name": "startString"
+  },
+  {
+    "name": "stringChunk",
+    "value": "Josh Junon (https://github.com/qix-)"
+  },
+  {
+    "name": "endString"
+  },
+  {
+    "name": "stringValue",
+    "value": "Josh Junon (https://github.com/qix-)"
+  },
+  {
+    "name": "endObject"
+  },
+  {
+    "name": "endArray"
+  }
+]

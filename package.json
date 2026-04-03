@@ -1,0 +1,22 @@
+{
+  "name": "test-stream-json-v2",
+  "version": "0.1.0",
+  "description": "test for migrating stream-json from v1 to v2 - part v2",
+  "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/BePo65/test-stream-json-v2.git"
+  },
+  "author": "BePo65",
+  "license": "MIT",
+  "scripts": {
+    "test": "node --test --test-reporter=spec"
+  },
+  "dependencies": {
+    "stream-json": "^2.1.0",
+    "streamtest": "^4.0.0"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
